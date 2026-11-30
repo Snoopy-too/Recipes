@@ -9305,5 +9305,490 @@
       "Stir honey with a splash of warm water until dissolved, then mix with fresh lemon juice and cold water over ice."
     ],
     "chefNotes": []
+  },
+  {
+    "id": "butter-chicken-curry-mild-spicy",
+    "title": "Butter Chicken Curry (Split-Batch: Mild & Spicy)",
+    "subtitle": "Jeff's split-batch butter chicken — one mild pan and one spicy pan from a shared velvety tomato base",
+    "category": "mains_meats",
+    "categoryLabel": "Mains, Meats & Fried",
+    "sourceType": "local",
+    "sourceFile": "03_Mains_and_Meats/Butter_Chicken_Curry_Mild_Spicy.md",
+    "googleDocUrl": "",
+    "image": "",
+    "icon": "🍛",
+    "scalingMode": "portion_weight",
+    "pieceName": "Servings",
+    "baseCount": 8,
+    "basePieceWeightGrams": 350,
+    "minCount": 2,
+    "maxCount": 24,
+    "minWeightGrams": 250,
+    "maxWeightGrams": 500,
+    "weightStepGrams": 25,
+    "sizePresets": [
+      {
+        "label": "Light Bowl (250g)",
+        "grams": 250
+      },
+      {
+        "label": "Standard Serving (350g)",
+        "grams": 350
+      },
+      {
+        "label": "Hearty Bowl (450g)",
+        "grams": 450
+      }
+    ],
+    "prepTime": "45 mins (incl. 30 min marinade)",
+    "cookTime": "35–40 mins",
+    "tempC": null,
+    "tempF": null,
+    "yieldText": "2 pans (600g chicken each; 6–8 servings total)",
+    "ingredientGroups": [
+      {
+        "groupName": "Mild Marinade (All 1,200g Chicken)",
+        "ingredients": [
+          {
+            "name": "Chicken Thighs (3–4 cm bite-sized pieces)",
+            "grams": 1200,
+            "amount": 1200,
+            "unit": "g",
+            "volumeText": "2.65 lbs (600g per pan)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Plain Yogurt",
+            "grams": 180,
+            "amount": 180,
+            "unit": "g",
+            "volumeText": "3/4 cup",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garlic Paste",
+            "grams": 30,
+            "amount": 30,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ginger Paste",
+            "grams": 30,
+            "amount": 30,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Lemon Juice",
+            "grams": 30,
+            "amount": 30,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garam Masala",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "1.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ground Cumin",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "1.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Sweet Paprika",
+            "grams": 5,
+            "amount": 5,
+            "unit": "g",
+            "volumeText": "2 tsp",
+            "isFlour": false,
+            "notes": "For color without heat"
+          },
+          {
+            "name": "Turmeric",
+            "grams": 3,
+            "amount": 3,
+            "unit": "g",
+            "volumeText": "1 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Fine Salt",
+            "grams": 10,
+            "amount": 10,
+            "unit": "g",
+            "volumeText": "1 2/3 tsp",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Shared Tomato Sauce Base (Split 50/50 Later)",
+        "ingredients": [
+          {
+            "name": "Neutral Oil",
+            "grams": 28,
+            "amount": 28,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": "Divided: 14g for searing chicken, 14g for sautéing onions"
+          },
+          {
+            "name": "Unsalted Butter",
+            "grams": 60,
+            "amount": 60,
+            "unit": "g",
+            "volumeText": "4 tbsp",
+            "isFlour": false,
+            "notes": "Divided: 30g for cooking, 30g cold for finishing (15g per pan)"
+          },
+          {
+            "name": "Onions (finely diced)",
+            "grams": 400,
+            "amount": 400,
+            "unit": "g",
+            "volumeText": "about 2 large",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garlic Paste",
+            "grams": 30,
+            "amount": 30,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ginger Paste",
+            "grams": 30,
+            "amount": 30,
+            "unit": "g",
+            "volumeText": "2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Crushed Tomatoes or Tomato Passata",
+            "grams": 800,
+            "amount": 800,
+            "unit": "g",
+            "volumeText": "2 standard 400g cans",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garam Masala",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "1.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ground Cumin",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "1.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ground Coriander",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "2 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Sweet Paprika",
+            "grams": 5,
+            "amount": 5,
+            "unit": "g",
+            "volumeText": "2 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Sugar or Honey",
+            "grams": 20,
+            "amount": 20,
+            "unit": "g",
+            "volumeText": "15–25g (1–1.5 tbsp)",
+            "isFlour": false,
+            "notes": "To balance tomato acidity"
+          },
+          {
+            "name": "Heavy Cream",
+            "grams": 200,
+            "amount": 200,
+            "unit": "g",
+            "volumeText": "200 ml (100g per pan)",
+            "isFlour": false,
+            "notes": "100g per pan"
+          },
+          {
+            "name": "Fine Salt (for sauce)",
+            "grams": 4,
+            "amount": 4,
+            "unit": "g",
+            "volumeText": "to taste",
+            "isFlour": false,
+            "notes": "Pinch for onions, then adjust both pans to taste before serving"
+          }
+        ]
+      },
+      {
+        "groupName": "Spicy Pan Add-ins (For 1 Pan Only)",
+        "ingredients": [
+          {
+            "name": "Cayenne Pepper or Kashmiri Chili Powder",
+            "grams": 3,
+            "amount": 3,
+            "unit": "g",
+            "volumeText": "2g medium-hot, 4g fiery",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Fresh Chilies (finely minced)",
+            "grams": 15,
+            "amount": 15,
+            "unit": "g",
+            "volumeText": "1–2 chilies (10–20g) or 2g red chili flakes",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Freshly Cracked Black Pepper",
+            "grams": 1,
+            "amount": 1,
+            "unit": "g",
+            "volumeText": "1/2 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Extra Garam Masala",
+            "grams": 1,
+            "amount": 1,
+            "unit": "g",
+            "volumeText": "1/2 tsp",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Optional Finishing",
+        "ingredients": [
+          {
+            "name": "Dried Fenugreek Leaves (Kasuri Methi)",
+            "grams": 1,
+            "amount": 1,
+            "unit": "g",
+            "volumeText": "0.5g per pan",
+            "isFlour": false,
+            "notes": "Crushed between your palms right at the end"
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Marinate the chicken (at least 30 minutes, or up to overnight): Toss 1,200g diced chicken thighs with all the Mild Marinade ingredients in a large bowl until evenly coated. Cover and refrigerate.",
+      "Sear the chicken in batches (high heat, do not overcrowd): Heat 14g neutral oil in a large pan over medium-high heat. Shake excess marinade off the chicken and sear in 2 to 3 batches for about 3 minutes per side until lightly charred. It does not need to be cooked all the way through yet. Transfer all seared chicken to a plate.",
+      "Build the shared tomato base (15 to 20 minutes): In your largest pot, melt 30g butter with the remaining 14g neutral oil over medium heat. Sauté 400g diced onions with a pinch of salt for 8 to 10 minutes until soft and golden. Stir in the garlic paste, ginger paste, garam masala, cumin, coriander, and sweet paprika, cooking for 30 to 60 seconds until fragrant (paste can scorch faster than fresh). Pour in 800g tomatoes and 15g sugar or honey, then simmer for 10 minutes.",
+      "Blend the sauce smooth: Remove the pot from the heat and blend the tomato mixture with an immersion blender (or in batches in a countertop blender) until completely velvety and smooth.",
+      "Split into two pans and add the heat: Divide the smooth sauce evenly between two pans, along with half the seared chicken (600g) in each. Mild pan: Leave as-is (add an extra pinch of sugar or honey if you want it slightly sweeter). Spicy pan: Stir in the cayenne or Kashmiri chili powder, minced fresh chilies (or red chili flakes), black pepper, and extra garam masala.",
+      "Simmer and finish (10 to 12 minutes): Simmer both pans gently over medium-low heat until the chicken is cooked through and the sauce thickens. Turn the heat to low and stir 100g heavy cream and 15g cold butter into each pan until glossy. If using dried fenugreek leaves (kasuri methi), crush 1g between your palms and stir half (0.5g) into each pan right at the end. Taste both pans and adjust salt before serving."
+    ],
+    "chefNotes": [
+      "Shared by Jeffrey Charles Moyse (Nov 2026) — designed as a split-batch recipe yielding one mild pan and one spicy pan from a single marinated chicken batch and shared velvety tomato base."
+    ]
+  },
+  {
+    "id": "japanese-milk-bread-tangzhong",
+    "title": "Japanese Milk Bread (Tangzhong Rolls)",
+    "subtitle": "Ultra-soft, pillowy Hokkaido-style tangzhong milk bread rolls",
+    "category": "breads_doughs",
+    "categoryLabel": "Breads, Doughs & Pizza",
+    "sourceType": "local",
+    "sourceFile": "01_Breads_Doughs_and_Pizza/Japanese_Milk_Bread_Tangzhong.md",
+    "googleDocUrl": "",
+    "image": "",
+    "icon": "🍞",
+    "scalingMode": "dough_balls",
+    "pieceName": "Milk Bread Rolls",
+    "baseCount": 15,
+    "basePieceWeightGrams": 52,
+    "minCount": 4,
+    "maxCount": 36,
+    "minWeightGrams": 35,
+    "maxWeightGrams": 150,
+    "weightStepGrams": 5,
+    "sizePresets": [
+      {
+        "label": "Mini Roll (40g)",
+        "grams": 40
+      },
+      {
+        "label": "Standard Roll (52g)",
+        "grams": 52
+      },
+      {
+        "label": "Burger Bun (80g)",
+        "grams": 80
+      },
+      {
+        "label": "Large Bun (100g)",
+        "grams": 100
+      }
+    ],
+    "prepTime": "2 hrs 30 mins (incl. proofing)",
+    "cookTime": "18–22 mins",
+    "tempC": 175,
+    "tempF": 350,
+    "yieldText": "14–16 rolls at 52g each (~780g total dough)",
+    "ingredientGroups": [
+      {
+        "groupName": "Tangzhong (Cooked & Cooled to Room Temp)",
+        "ingredients": [
+          {
+            "name": "Water",
+            "grams": 60,
+            "amount": 60,
+            "unit": "ml",
+            "volumeText": "1/4 cup",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Milk",
+            "grams": 60,
+            "amount": 60,
+            "unit": "ml",
+            "volumeText": "1/4 cup",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Bread Flour",
+            "grams": 23,
+            "amount": 23,
+            "unit": "g",
+            "volumeText": "3 tbsp",
+            "isFlour": true,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Japanese Milk Bread Dough",
+        "ingredients": [
+          {
+            "name": "Milk (lukewarm)",
+            "grams": 130,
+            "amount": 130,
+            "unit": "ml",
+            "volumeText": "1/2 cup + 1 tbsp",
+            "isFlour": false,
+            "notes": "38–43°C / 100–110°F for blooming yeast"
+          },
+          {
+            "name": "Active Dry Yeast",
+            "grams": 7,
+            "amount": 7,
+            "unit": "g",
+            "volumeText": "2 1/4 tsp (1 packet)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Sugar",
+            "grams": 50,
+            "amount": 50,
+            "unit": "g",
+            "volumeText": "1/4 cup",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Egg",
+            "grams": 50,
+            "amount": 1,
+            "unit": "egg",
+            "volumeText": "1 large egg (50g)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Bread Flour",
+            "grams": 350,
+            "amount": 350,
+            "unit": "g",
+            "volumeText": "about 2 2/3 cups, spoon and leveled",
+            "isFlour": true,
+            "notes": ""
+          },
+          {
+            "name": "Sea Salt",
+            "grams": 6,
+            "amount": 6,
+            "unit": "g",
+            "volumeText": "1 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Unsalted Butter (softened)",
+            "grams": 58,
+            "amount": 58,
+            "unit": "g",
+            "volumeText": "4 tbsp (1/2 stick)",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Make the tangzhong: Whisk 60 ml water, 60 ml milk, and 23 g bread flour in a small saucepan until smooth. Cook over medium-low heat, whisking constantly, for 2–3 minutes until thickened into a smooth, pudding-like paste (about 65°C / 149°F). Transfer to a small bowl, press plastic wrap directly onto the surface, and cool completely to room temperature.",
+      "Bloom the yeast: Stir 7 g active dry yeast and a pinch of the 50 g sugar into 130 ml lukewarm milk. Let stand 5–10 minutes until foamy.",
+      "Mix the dough: In a stand mixer fitted with a dough hook, combine 350 g bread flour, remaining sugar, 6 g sea salt, 50 g egg (1 egg), the room-temperature tangzhong, and the bloomed yeast mixture. Mix on low speed until a shaggy dough forms, then knead on medium-low for 5 minutes.",
+      "Incorporate butter: Add 58 g softened unsalted butter a few pieces at a time while kneading on medium speed. Continue kneading 8–10 minutes until the dough is silky, elastic, pulls cleanly from the bowl sides, and passes the windowpane test.",
+      "First rise: Shape into a smooth ball, place in a lightly greased bowl, cover, and proof in a warm spot for 60–90 minutes until doubled in size.",
+      "Divide and shape: Gently deflate the dough and divide into 14 to 16 equal pieces (52 g each). Roll each piece into a tight, smooth ball and arrange in a parchment-lined or buttered baking pan with slight spacing.",
+      "Second rise: Cover loosely and proof 45–60 minutes until puffy and touching. Preheat the oven to 175°C (350°F).",
+      "Bake: Optionally brush tops lightly with milk or egg wash. Bake at 175°C (350°F) for 18–22 minutes until deeply golden brown (internal temp 88–90°C / 190–195°F). Brush warm rolls with melted butter if desired."
+    ],
+    "chefNotes": [
+      "Always cool the tangzhong to room temperature before adding it to the main dough so the heat does not kill the yeast.",
+      "Total flour is 373g (23g in the tangzhong + 350g in the main dough), yielding ~780g of finished dough for 14–16 rolls at 52g each."
+    ]
   }
 ]
