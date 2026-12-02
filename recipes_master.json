@@ -9790,5 +9790,338 @@
       "Always cool the tangzhong to room temperature before adding it to the main dough so the heat does not kill the yeast.",
       "Total flour is 373g (23g in the tangzhong + 350g in the main dough), yielding ~780g of finished dough for 14–16 rolls at 52g each."
     ]
+  },
+  {
+    "id": "creamy-western-kabocha-soup",
+    "title": "Creamy Western Kabocha Soup",
+    "subtitle": "Silky Japanese kabocha squash soup simmered with aromatics, consommé & whole milk",
+    "category": "sides_rice_beans",
+    "categoryLabel": "Sides, Rice, Beans & Soups",
+    "sourceType": "gdocs",
+    "sourceFile": "06_Google_Docs_Recipes/Creamy_Western_Kabocha_Soup.md",
+    "googleDocUrl": "https://docs.google.com/document/d/1o0ZrmhBJWuimgd17xn_tf66-raZXIcox6rMdLNN9qIQ/edit",
+    "image": "",
+    "icon": "🎃",
+    "scalingMode": "batch_volume",
+    "pieceName": "Servings",
+    "baseCount": 4,
+    "basePieceWeightGrams": 414,
+    "minCount": 1,
+    "maxCount": 16,
+    "minWeightGrams": 200,
+    "maxWeightGrams": 600,
+    "weightStepGrams": 25,
+    "sizePresets": [],
+    "prepTime": "10 mins",
+    "cookTime": "25 mins",
+    "tempC": 100,
+    "tempF": 212,
+    "yieldText": "4 servings (~1.65 kg)",
+    "ingredientGroups": [
+      {
+        "groupName": "Soup Base",
+        "ingredients": [
+          {
+            "name": "Kabocha Flesh (peeled, seeded, 2–3 cm cubes)",
+            "grams": 650,
+            "amount": 650,
+            "unit": "g",
+            "volumeText": "~1 medium whole kabocha (~850–950g before prep)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Olive Oil (or Neutral Cooking Oil)",
+            "grams": 20,
+            "amount": 20,
+            "unit": "g",
+            "volumeText": "~1.5 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Yellow Onion (thinly sliced)",
+            "grams": 150,
+            "amount": 150,
+            "unit": "g",
+            "volumeText": "~1 medium onion",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Fresh Garlic (minced or smashed)",
+            "grams": 12,
+            "amount": 12,
+            "unit": "g",
+            "volumeText": "2–3 cloves",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Water",
+            "grams": 450,
+            "amount": 450,
+            "unit": "g",
+            "volumeText": "450 ml (~1.9 cups)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Chicken or Vegetable Consommé / Bouillon Powder",
+            "grams": 8,
+            "amount": 8,
+            "unit": "g",
+            "volumeText": "~1.5 cubes",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Finishing & Seasoning",
+        "ingredients": [
+          {
+            "name": "Whole Milk",
+            "grams": 350,
+            "amount": 350,
+            "unit": "g",
+            "volumeText": "~1.5 cups",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Salt",
+            "grams": 3,
+            "amount": 3,
+            "unit": "g",
+            "volumeText": "~1/2 tsp",
+            "isFlour": false,
+            "notes": "Adjust to taste depending on bouillon"
+          },
+          {
+            "name": "Freshly Ground Black Pepper",
+            "grams": 1,
+            "amount": 1,
+            "unit": "g",
+            "volumeText": "~1/2 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Ground Nutmeg",
+            "grams": 0.5,
+            "amount": 0.5,
+            "unit": "g",
+            "volumeText": "~1/4 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Dried Thyme or Sage (Optional)",
+            "grams": 1,
+            "amount": 1,
+            "unit": "g",
+            "volumeText": "~1 tsp",
+            "isFlour": false,
+            "notes": "Optional"
+          },
+          {
+            "name": "Butter (Optional)",
+            "grams": 10,
+            "amount": 10,
+            "unit": "g",
+            "volumeText": "~2 tsp",
+            "isFlour": false,
+            "notes": "Optional—stir in at the very end for richness"
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Prep the Kabocha: Halve the kabocha, scoop out the seeds, and peel off the green skin with a peeler or knife. Cut 650g flesh into even 2–3 cm chunks.",
+      "Sweat the Aromatics: Heat 20g olive oil in a medium pot over medium-low heat. Add 150g sliced onion with a pinch of salt and cook 6–8 minutes until soft and translucent without browning. Stir in 12g minced garlic and 1g dried thyme (if using) and cook 1 minute until fragrant.",
+      "Simmer the Kabocha: Add 650g kabocha, 450g water, and 8g consommé. Bring to a gentle boil, cover, and simmer over medium-low heat for 12–15 minutes until the kabocha is completely fork-tender.",
+      "Puree Until Smooth: Take the pot off the heat and blend with an immersion blender (or in batches in a standard blender, venting the lid slightly for steam) until silky smooth.",
+      "Finish with Whole Milk: Place the pot back over low heat. Stir in 350g whole milk, 0.5g ground nutmeg, 1g black pepper, and the remaining 3g salt (taste first, as consommé brands vary in saltiness). Heat gently 2–3 minutes until hot—avoid boiling once the milk is in. Swirl in 10g butter off the heat if desired, then serve."
+    ],
+    "chefNotes": [
+      "Flavor Tip: Adding 1–2g smoked paprika, cumin, or curry powder alongside the garlic gives the soup a deeper roasted warmth that pairs well with kabocha's natural sweetness.",
+      "Gentle Reheating: Avoid boiling after adding milk so the soup stays silky smooth."
+    ]
+  },
+  {
+    "id": "hakusai-cream-stew",
+    "title": "Hakusai Cream Stew",
+    "subtitle": "Rich Japanese-style Napa cabbage & seared chicken thigh stew thickened with a pan-roux",
+    "category": "mains_meats",
+    "categoryLabel": "Mains, Meats & Fried",
+    "sourceType": "gdocs",
+    "sourceFile": "06_Google_Docs_Recipes/Hakusai_Cream_Stew.md",
+    "googleDocUrl": "https://docs.google.com/document/d/1DjOhwDucgstfNkY7Z-2aGboZ2cKDfhSh4V6tnw2zcng/edit",
+    "image": "",
+    "icon": "🍲",
+    "scalingMode": "batch_volume",
+    "pieceName": "Servings",
+    "baseCount": 6,
+    "basePieceWeightGrams": 490,
+    "minCount": 1,
+    "maxCount": 18,
+    "minWeightGrams": 250,
+    "maxWeightGrams": 700,
+    "weightStepGrams": 25,
+    "sizePresets": [],
+    "prepTime": "15 mins",
+    "cookTime": "25 mins",
+    "tempC": 100,
+    "tempF": 212,
+    "yieldText": "6 servings (generous for 4 with leftovers; ~2.9 kg)",
+    "ingredientGroups": [
+      {
+        "groupName": "Produce",
+        "ingredients": [
+          {
+            "name": "Hakusai (Napa Cabbage)",
+            "grams": 960,
+            "amount": 960,
+            "unit": "g",
+            "volumeText": "~1/2 large head, separated into white stems & green leaves",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Onion (thinly sliced)",
+            "grams": 240,
+            "amount": 240,
+            "unit": "g",
+            "volumeText": "1 large onion",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garlic (minced)",
+            "grams": 12,
+            "amount": 12,
+            "unit": "g",
+            "volumeText": "2–3 cloves",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Protein",
+        "ingredients": [
+          {
+            "name": "Chicken Thigh (Torimomo, bite-sized)",
+            "grams": 600,
+            "amount": 600,
+            "unit": "g",
+            "volumeText": "~2 standard thighs",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Pantry & Fats",
+        "ingredients": [
+          {
+            "name": "Neutral Oil (for searing)",
+            "grams": 21,
+            "amount": 21,
+            "unit": "g",
+            "volumeText": "1–2 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Unsalted Butter",
+            "grams": 48,
+            "amount": 48,
+            "unit": "g",
+            "volumeText": "~3.5 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Flour (Hakurikiko or All-Purpose)",
+            "grams": 60,
+            "amount": 60,
+            "unit": "g",
+            "volumeText": "~6 tbsp",
+            "isFlour": true,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Liquids",
+        "ingredients": [
+          {
+            "name": "Milk",
+            "grams": 720,
+            "amount": 720,
+            "unit": "ml",
+            "volumeText": "720 ml (optionally swap 120–240 ml for heavy cream)",
+            "isFlour": false,
+            "notes": "Optionally swap 120–240ml for heavy cream for extra richness"
+          },
+          {
+            "name": "Water (or Sake / White Wine)",
+            "grams": 240,
+            "amount": 240,
+            "unit": "ml",
+            "volumeText": "240 ml",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Seasonings & Optional Finishers",
+        "ingredients": [
+          {
+            "name": "Consommé Granules",
+            "grams": 10,
+            "amount": 10,
+            "unit": "g",
+            "volumeText": "2.5 tsp (or 2 bouillon cubes)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Salt & Black Pepper",
+            "grams": 6,
+            "amount": 6,
+            "unit": "g",
+            "volumeText": "~1–1.25 tsp salt + pinch for chicken, plus pepper to taste",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Grated Parmesan or Soy Sauce (Optional)",
+            "grams": 15,
+            "amount": 15,
+            "unit": "g",
+            "volumeText": "2–2.5 tbsp Parmesan OR 1 tsp soy sauce",
+            "isFlour": false,
+            "notes": "Optional finisher right before removing from heat"
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Prep and Separate the Hakusai: Cut 960g hakusai into two piles—slice the thick white stems into 3–4 cm bite-sized pieces (on a slight diagonal) and roughly chop the green leaves into 4–5 cm squares. Lightly season 600g chicken thigh pieces with salt and pepper.",
+      "Brown the Chicken in Batches (6–8 mins): Heat 21g (1–2 tbsp) neutral oil in a large pot or Dutch oven (4–5L) over medium-high heat. Sear chicken skin-side down in two batches so pieces brown instead of steaming (they do not need to be cooked through yet). Transfer to a plate.",
+      "Sweat the Stems and Aromatics (6–8 mins): Melt 48g butter in the same pot over medium heat. Add 240g sliced onion, 12g minced garlic, and hakusai white stems. Sauté until onion is translucent and stems look glossy and slightly softened. Add green leaves two handfuls at a time, stirring until wilted.",
+      "Build the Pan-Roux (1–2 mins): Turn heat to low. Return browned chicken and resting juices to the pot. Sprinkle 60g flour evenly over the vegetables and chicken, stirring continuously until the flour absorbs the butter and no dry white patches remain.",
+      "Add Liquid Gradually and Simmer (10–12 mins): Pour in 240ml water and 720ml milk in 3–4 separate additions, stirring thoroughly after each pour so the flour dissolves smoothly. Stir in 10g (2.5 tsp) consommé. Bring to a very gentle simmer (do not boil hard or milk may split) and cook uncovered, stirring occasionally, until thickened and stems are tender.",
+      "Adjust Seasoning and Finish: Adjust with salt (around 1–1.25 tsp) and plenty of freshly cracked black pepper. If using, stir in 2–2.5 tbsp grated Parmesan or 1 tsp soy sauce right before removing from heat."
+    ],
+    "chefNotes": [
+      "Equipment Note: Use a large, wide heavy-bottomed pot or Dutch oven (at least 4–5 liters) so the cabbage cooks down evenly and the sauce reduces properly.",
+      "Protein & Veg Swaps: Replace chicken with 360g thick-cut bacon, 360g sliced smoked sausage, or 480g fresh salmon fillets (lightly floured and seared). Mix in 200g shimeji mushrooms with the stems or 1 cup sweet corn near the end.",
+      "Serving & Reheating: Serve over steamed Japanese short-grain rice, alongside crusty bread, or over hot buttered pasta. Refrigerate up to 3 days and reheat gently over low heat (or 50–60% microwave power) with a splash of milk or water—avoid boiling hard."
+    ]
   }
 ]
