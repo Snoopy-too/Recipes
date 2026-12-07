@@ -9963,7 +9963,7 @@
     "scalingMode": "batch_volume",
     "pieceName": "Servings",
     "baseCount": 6,
-    "basePieceWeightGrams": 490,
+    "basePieceWeightGrams": 520,
     "minCount": 1,
     "maxCount": 18,
     "minWeightGrams": 250,
@@ -9974,7 +9974,7 @@
     "cookTime": "25 mins",
     "tempC": 100,
     "tempF": 212,
-    "yieldText": "6 servings (generous for 4 with leftovers; ~2.9 kg)",
+    "yieldText": "6 servings (generous for 4 with leftovers; ~3.1 kg)",
     "ingredientGroups": [
       {
         "groupName": "Produce",
@@ -9987,6 +9987,15 @@
             "volumeText": "~1/2 large head, separated into white stems & green leaves",
             "isFlour": false,
             "notes": ""
+          },
+          {
+            "name": "Carrots (thinly sliced)",
+            "grams": 180,
+            "amount": 180,
+            "unit": "g",
+            "volumeText": "~1.5 medium carrots",
+            "isFlour": false,
+            "notes": "Peeled and thinly sliced into half-moons or bite-sized pieces"
           },
           {
             "name": "Onion (thinly sliced)",
@@ -10111,11 +10120,11 @@
       }
     ],
     "instructions": [
-      "Prep and Separate the Hakusai: Cut 960g hakusai into two piles—slice the thick white stems into 3–4 cm bite-sized pieces (on a slight diagonal) and roughly chop the green leaves into 4–5 cm squares. Lightly season 600g chicken thigh pieces with salt and pepper.",
+      "Prep and Separate the Hakusai and Carrots: Cut 960g hakusai into two piles—slice the thick white stems into 3–4 cm bite-sized pieces (on a slight diagonal) and roughly chop the green leaves into 4–5 cm squares. Peel and thinly slice 180g carrots into half-moons or bite-sized pieces. Lightly season 600g chicken thigh pieces with salt and pepper.",
       "Brown the Chicken in Batches (6–8 mins): Heat 21g (1–2 tbsp) neutral oil in a large pot or Dutch oven (4–5L) over medium-high heat. Sear chicken skin-side down in two batches so pieces brown instead of steaming (they do not need to be cooked through yet). Transfer to a plate.",
-      "Sweat the Stems and Aromatics (6–8 mins): Melt 48g butter in the same pot over medium heat. Add 240g sliced onion, 12g minced garlic, and hakusai white stems. Sauté until onion is translucent and stems look glossy and slightly softened. Add green leaves two handfuls at a time, stirring until wilted.",
+      "Sweat the Stems, Carrots, and Aromatics (6–8 mins): Melt 48g butter in the same pot over medium heat. Add 240g sliced onion, 12g minced garlic, 180g sliced carrots, and hakusai white stems. Sauté until onion is translucent and stems look glossy and slightly softened. Add green leaves two handfuls at a time, stirring until wilted.",
       "Build the Pan-Roux (1–2 mins): Turn heat to low. Return browned chicken and resting juices to the pot. Sprinkle 60g flour evenly over the vegetables and chicken, stirring continuously until the flour absorbs the butter and no dry white patches remain.",
-      "Add Liquid Gradually and Simmer (10–12 mins): Pour in 240ml water and 720ml milk in 3–4 separate additions, stirring thoroughly after each pour so the flour dissolves smoothly. Stir in 10g (2.5 tsp) consommé. Bring to a very gentle simmer (do not boil hard or milk may split) and cook uncovered, stirring occasionally, until thickened and stems are tender.",
+      "Add Liquid Gradually and Simmer (10–12 mins): Pour in 240ml water and 720ml milk in 3–4 separate additions, stirring thoroughly after each pour so the flour dissolves smoothly. Stir in 10g (2.5 tsp) consommé. Bring to a very gentle simmer (do not boil hard or milk may split) and cook uncovered, stirring occasionally, until thickened and the hakusai stems and carrots are tender.",
       "Adjust Seasoning and Finish: Adjust with salt (around 1–1.25 tsp) and plenty of freshly cracked black pepper. If using, stir in 2–2.5 tbsp grated Parmesan or 1 tsp soy sauce right before removing from heat."
     ],
     "chefNotes": [

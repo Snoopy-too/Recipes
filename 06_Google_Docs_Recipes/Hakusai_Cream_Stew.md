@@ -11,6 +11,7 @@ Use a large, wide heavy-bottomed pot or Dutch oven (at least 4–5 liters) so th
 | Category | Ingredient | Amount / Notes |
 | --- | --- | --- |
 | **Produce** | Hakusai (Napa cabbage) | 960g (approx. 1/2 large head), separated into white stems and green leaves |
+|  | Carrots | 180g (approx. 1.5 medium carrots), peeled and thinly sliced into half-moons or bite-sized pieces |
 |  | Onion | 240g (1 large onion), thinly sliced |
 |  | Garlic | 2–3 cloves, minced |
 | **Protein** | Chicken thigh (*torimomo*) | 600g (approx. 2 standard thighs), cut into bite-sized pieces |
@@ -25,11 +26,11 @@ Use a large, wide heavy-bottomed pot or Dutch oven (at least 4–5 liters) so th
 
 ## Instructions
 
-1. **Prep and separate the hakusai:** Cut the 960g hakusai into two distinct piles. Slice the thick white stems into 3–4 cm bite-sized pieces (cutting on a slight diagonal helps them cook faster), and roughly chop the tender green leaves into 4–5 cm squares. Season the 600g chicken lightly with salt and pepper.
+1. **Prep and separate the hakusai and carrots:** Cut the 960g hakusai into two distinct piles. Slice the thick white stems into 3–4 cm bite-sized pieces (cutting on a slight diagonal helps them cook faster), and roughly chop the tender green leaves into 4–5 cm squares. Peel and thinly slice 180g carrots into half-moons or bite-sized pieces so they cook through evenly. Season the 600g chicken lightly with salt and pepper.
 2. **Brown the chicken in batches (medium-high heat, 6–8 minutes total):** Heat 1–2 tbsp neutral oil in your large pot or Dutch oven. Sear the chicken skin-side down in two batches so the pieces brown beautifully instead of steaming (they do not need to be cooked through yet). Transfer the browned chicken to a plate and set aside.
-3. **Sweat the stems and aromatics (medium heat, 6–8 minutes):** Melt the 48g butter in the same pot. Add the sliced onion, minced garlic, and hakusai white stems. Sauté until the onion becomes translucent and the stems look glossy and slightly softened. Add the green leaves two handfuls at a time, stirring until they wilt down to make room in the pot.
+3. **Sweat the stems, carrots, and aromatics (medium heat, 6–8 minutes):** Melt the 48g butter in the same pot. Add the sliced onion, minced garlic, sliced carrots, and hakusai white stems. Sauté until the onion becomes translucent and the stems look glossy and slightly softened. Add the green leaves two handfuls at a time, stirring until they wilt down to make room in the pot.
 4. **Build the pan-roux (low heat, 1–2 minutes):** Turn the heat down to low to prevent clumping. Return the browned chicken and any resting juices back to the pot. Sprinkle the 60g flour evenly over the vegetables and chicken, stirring continuously until the flour completely absorbs the butter and no dry white patches remain.
-5. **Add liquid gradually and simmer (low-medium heat, 10–12 minutes):** Pour in the 240ml water and 720ml milk in three to four separate additions, stirring thoroughly after each pour so the flour dissolves smoothly into a silky base. Stir in the 2.5 tsp consommé. Bring to a very gentle simmer—do not let it boil hard, or the milk may split—and cook uncovered, stirring occasionally, until the sauce thickens and the hakusai stems are tender.
+5. **Add liquid gradually and simmer (low-medium heat, 10–12 minutes):** Pour in the 240ml water and 720ml milk in three to four separate additions, stirring thoroughly after each pour so the flour dissolves smoothly into a silky base. Stir in the 2.5 tsp consommé. Bring to a very gentle simmer—do not let it boil hard, or the milk may split—and cook uncovered, stirring occasionally, until the sauce thickens and the hakusai stems and carrots are tender.
 6. **Adjust seasoning and finish:** Taste the sauce and adjust with salt (around 1–1.25 tsp) and plenty of freshly cracked black pepper. If using, stir in 2–2.5 tbsp grated Parmesan or 1 tsp soy sauce right before removing from the heat.
 
 ## Variations & Serving Tips
