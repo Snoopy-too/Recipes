@@ -10132,5 +10132,161 @@
       "Protein & Veg Swaps: Replace chicken with 360g thick-cut bacon, 360g sliced smoked sausage, or 480g fresh salmon fillets (lightly floured and seared). Mix in 200g shimeji mushrooms with the stems or 1 cup sweet corn near the end.",
       "Serving & Reheating: Serve over steamed Japanese short-grain rice, alongside crusty bread, or over hot buttered pasta. Refrigerate up to 3 days and reheat gently over low heat (or 50–60% microwave power) with a splash of milk or water—avoid boiling hard."
     ]
+  },
+  {
+    "id": "creamy-non-stringy-mozzarella-mac-and-cheese",
+    "title": "Creamy Non-Stringy Mozzarella Mac & Cheese",
+    "subtitle": "Velvety stovetop mac & cheese engineered for pre-shredded low-moisture mozzarella (Costco yellow bag)",
+    "category": "sides_rice_beans",
+    "categoryLabel": "Sides, Rice, Beans & Soups",
+    "sourceType": "gdocs",
+    "sourceFile": "06_Google_Docs_Recipes/Creamy_Non_Stringy_Mozzarella_Mac_and_Cheese.md",
+    "googleDocUrl": "https://docs.google.com/document/d/1yRdo2jdUBNnd09aVtjbnlMZEm6NJ08LwxjmTomanMnU/edit",
+    "image": "",
+    "icon": "🧀",
+    "scalingMode": "portion_weight",
+    "pieceName": "Servings",
+    "baseCount": 2,
+    "basePieceWeightGrams": 450,
+    "minCount": 1,
+    "maxCount": 12,
+    "minWeightGrams": 200,
+    "maxWeightGrams": 700,
+    "weightStepGrams": 25,
+    "sizePresets": [],
+    "prepTime": "5 mins",
+    "cookTime": "15 mins",
+    "tempC": 100,
+    "tempF": 212,
+    "yieldText": "2 servings (200g dry macaroni; ~900g finished)",
+    "ingredientGroups": [
+      {
+        "groupName": "Pasta & Cheese Sauce",
+        "ingredients": [
+          {
+            "name": "Dry Macaroni",
+            "grams": 200,
+            "amount": 200,
+            "unit": "g",
+            "volumeText": "~2 cups",
+            "isFlour": false,
+            "notes": "Reserve at least 80g (~1/3 cup) starchy pasta water before draining"
+          },
+          {
+            "name": "Shredded Low-Moisture Mozzarella",
+            "grams": 150,
+            "amount": 150,
+            "unit": "g",
+            "volumeText": "~1.5 cups (e.g., yellow Costco bag)",
+            "isFlour": false,
+            "notes": "Optional: rinse 5 sec under cold water & pat dry to remove cellulose"
+          },
+          {
+            "name": "Whole Milk (or Evaporated Milk)",
+            "grams": 240,
+            "amount": 240,
+            "unit": "g",
+            "volumeText": "240 ml (~1 cup)",
+            "isFlour": false,
+            "notes": "Use evaporated milk for extra richness"
+          },
+          {
+            "name": "Neutral Oil (or Butter)",
+            "grams": 15,
+            "amount": 15,
+            "unit": "g",
+            "volumeText": "1 tbsp",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Emulsifier / Thickener (Choose One)",
+        "ingredients": [
+          {
+            "name": "Processed Cheese (American or Torokeru Slices)",
+            "grams": 35,
+            "amount": 35,
+            "unit": "g",
+            "volumeText": "30–40g (1–2 slices)",
+            "isFlour": false,
+            "notes": "Option A — smoothest, most foolproof result"
+          },
+          {
+            "name": "OR Cornstarch",
+            "grams": 5.5,
+            "amount": 5.5,
+            "unit": "g",
+            "volumeText": "5–6g (~2 tsp)",
+            "isFlour": false,
+            "notes": "Option B — pantry option, reduced to account for anti-caking coating"
+          }
+        ]
+      },
+      {
+        "groupName": "Seasonings & Optional Boosters",
+        "ingredients": [
+          {
+            "name": "Dijon or Yellow Mustard",
+            "grams": 5,
+            "amount": 5,
+            "unit": "g",
+            "volumeText": "1 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Garlic Powder",
+            "grams": 1.5,
+            "amount": 1.5,
+            "unit": "g",
+            "volumeText": "1/2 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Black or White Pepper",
+            "grams": 0.5,
+            "amount": 0.5,
+            "unit": "g",
+            "volumeText": "1/4 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Salt",
+            "grams": 3,
+            "amount": 3,
+            "unit": "g",
+            "volumeText": "~1/2 tsp (plus extra for pasta water)",
+            "isFlour": false,
+            "notes": "Adjust to taste at the end"
+          },
+          {
+            "name": "Finely Grated Parmesan (Optional)",
+            "grams": 18,
+            "amount": 18,
+            "unit": "g",
+            "volumeText": "15–20g (~2–3 tbsp)",
+            "isFlour": false,
+            "notes": "Optional flavor booster; also pairs well with a tiny pinch of nutmeg or a few drops of Worcestershire or hot sauce"
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Rinse and Dry the Mozzarella (Optional, for Smoothest Texture): Weigh 150g shredded mozzarella into a strainer. Run cold water over it for about 5 seconds while tossing with your fingers to wash off loose anti-caking cellulose, then pat dry thoroughly on a clean kitchen towel.",
+      "Boil the Macaroni and Reserve Pasta Water (8–10 mins): Cook 200g dry macaroni in well-salted boiling water until just al dente. Scoop out and save at least 80g (about 1/3 cup) of the starchy cooking water, then drain the pasta.",
+      "Mix the Milk Base (Off the Heat): In the empty pot off the burner, prepare your base. For the cornstarch option, whisk 5–6g cornstarch into 240g cold whole milk until completely lump-free. For the processed cheese option, omit the cornstarch and simply pour in 240g whole milk. Stir in 15g neutral oil (or butter), 5g mustard, 1.5g garlic powder, 0.5g pepper, and 3g salt.",
+      "Simmer the Base (2–3 mins over Medium Heat): Place the pot over medium heat and stir constantly until it reaches a gentle simmer. For the cornstarch option, simmer 1–2 minutes until lightly thickened and the raw starch flavor cooks out. For the processed cheese option, tear 30–40g processed cheese into pieces and whisk into the simmering milk until completely melted and smooth.",
+      "Melt the Mozzarella Off the Heat: Remove the pot completely from the heat and wait 30 seconds for the temperature to drop slightly (keeping it off the burner prevents strings and graininess). Add the 150g shredded mozzarella in 3–4 small handfuls, whisking steadily until each batch fully melts before adding the next. Whisk in any optional Parmesan (15–20g), nutmeg, or Worcestershire/hot sauce now.",
+      "Fold in the Pasta and Adjust Consistency: Add the drained macaroni and stir gently to coat. Splash in reserved pasta water 15g (1 tbsp) at a time until the sauce is glossy and slightly looser than you want—it thickens quickly as it cools. Taste and adjust salt or pepper, then serve immediately."
+    ],
+    "chefNotes": [
+      "Best Cheese Choice: Engineered specifically for pre-shredded, low-moisture mozzarella (such as the yellow Costco bag) so it melts silky-smooth without turning stringy or clumping.",
+      "Sodium Citrate Variation: If you have sodium citrate on hand, skip both the cornstarch and processed cheese. Dissolve 5g sodium citrate in 200g milk or pasta water, bring to a simmer, pull off the heat, and whisk in 150–200g mozzarella.",
+      "Reheating Leftovers: Warm gently in a skillet or microwave with a splash of milk (15–30g per serving), stirring halfway through so the sauce stays creamy instead of separating."
+    ]
   }
 ]
