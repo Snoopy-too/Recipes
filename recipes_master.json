@@ -112,6 +112,10 @@
     ],
     "chefNotes": [
       "Selected the 23.6% butter-to-flour ratio (500g flour : 118g butter : 255g buttermilk), which matches King Arthur's benchmark for maximum lift without butter pooling."
+    ],
+    "tags": [
+      "Breakfast",
+      "Baking"
     ]
   },
   {
@@ -268,6 +272,9 @@
     ],
     "chefNotes": [
       "Tip: Select 16 buns at 80g each on the sliders above to match your 650g flour batch automatically."
+    ],
+    "tags": [
+      "Baking"
     ]
   },
   {
@@ -411,6 +418,9 @@
     ],
     "chefNotes": [
       "Canonical King Arthur formula (100% flour, 63.1% milk, 11.9% butter, 13.9% egg, 12% potato). Bump the Roll Count slider to 32 for your 760g double batch."
+    ],
+    "tags": [
+      "Baking"
     ]
   },
   {
@@ -543,7 +553,11 @@
       "Proof covered in greased pans for 1 hour. Preheat oven to 175°C (350°F).",
       "Brush with egg wash and bake 23–25 minutes until golden. Brush immediately with simple syrup while hot."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Baking"
+    ]
   },
   {
     "id": "english-muffin-bread",
@@ -666,7 +680,11 @@
       "Transfer to prepared pan and let rise until crowning 1/4 inch above the rim.",
       "Bake at 190°C (375°F) until internal temperature hits 88°C (190°F), tenting loosely with foil at 20 minutes if browning rapidly."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Breakfast",
+      "Baking"
+    ]
   },
   {
     "id": "griddle-english-muffins",
@@ -784,7 +802,11 @@
       "Proof 30–45 minutes until puffy, then cook on a dry heavy skillet over medium-low heat for 6–8 minutes per side until 93°C (200°F) inside.",
       "Cool on a wire rack and fork-split to preserve nooks and crannies."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Breakfast",
+      "Baking"
+    ]
   },
   {
     "id": "ny-style-bagels",
@@ -933,7 +955,11 @@
       "Divide into equal balls using your chosen bagel count and gram weight, shape rings, and proof 45–60 minutes (or overnight in the fridge).",
       "Boil in the honey-baking soda water bath for 30–60 seconds per side, brush with egg wash, top with Everything seasoning, and bake at 246°C (475°F) for 12–15 minutes."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Breakfast",
+      "Baking"
+    ]
   },
   {
     "id": "soft-yogurt-naan",
@@ -1058,7 +1084,10 @@
       "Mix in oil, yogurt, flour, salt, and baking soda; knead into a soft, smooth dough and let rise 1 hour.",
       "Divide into equal dough balls, roll thin, and sear on a dry cast-iron skillet until bubbly and blistered."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Baking"
+    ]
   },
   {
     "id": "potato-burger-buns",
@@ -1183,7 +1212,10 @@
       "Portion into your selected bun count and gram weight, shape into tight rounds, and proof 45–60 minutes.",
       "Bake at 180°C (355°F) for 15–20 minutes until golden."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Baking"
+    ]
   },
   {
     "id": "flour-tortillas",
@@ -1286,7 +1318,12 @@
       "Divide into equal dough balls using your chosen count and gram weight; cover and rest 15 minutes.",
       "Roll thin and cook on a hot dry comal or cast-iron skillet for 30–45 seconds per side until blistered."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Baking",
+      "Quick"
+    ]
   },
   {
     "id": "sourdough-poolish-pizza-dough",
@@ -1388,7 +1425,10 @@
       "Perform stretch-and-folds, bulk ferment, then divide into your selected number of pies and gram weight per dough ball.",
       "Cold-ferment 24–48 hours before stretching and baking at maximum oven/steel temperature."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Baking"
+    ]
   },
   {
     "id": "students-pizza-wheat-biga",
@@ -1518,14 +1558,17 @@
       "Mix bread flour, cake flour, 200g ripe biga, cold water, and sea salt.",
       "Portion into dough balls using your chosen count and weight above and ferment 48–72 hours."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Baking"
+    ]
   },
   {
     "id": "copycat-fritos-corn-chips",
     "title": "Homemade Copycat Fritos Corn Chips",
     "subtitle": "Crispy nixtamalized Masa Harina corn chips with Japan sourcing notes",
-    "category": "breads_doughs",
-    "categoryLabel": "Breads, Doughs & Pizza",
+    "category": "sides_rice_beans",
+    "categoryLabel": "Sides, Rice, Beans & Soups",
     "sourceType": "gdocs",
     "sourceFile": "06_Google_Docs_Recipes/Homemade_Copycat_Fritos_Corn_Chips.md",
     "googleDocUrl": "https://docs.google.com/document/d/1JFoD9Ui9_y3WykEKGCQzH0fkiAs7GXQ5uSFcwViHRhk/edit",
@@ -1594,7 +1637,12 @@
       "Roll between plastic wrap to 1.0–1.5mm thin and slice into 1.2cm × 5cm ribbons.",
       "Fry in corn or canola oil at 175°C–180°C (350°F) for 60–90 seconds until golden. Drain and salt immediately."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "bullseye-hickory-bbq-sauce",
@@ -1726,6 +1774,10 @@
     ],
     "chefNotes": [
       "Tap Half (½×) for your 117g ketchup batch or Generous (1½×) for your 352g ketchup extra batch."
+    ],
+    "tags": [
+      "Copycat",
+      "Quick"
     ]
   },
   {
@@ -1846,7 +1898,10 @@
       "Whisk all ingredients together in a saucepan.",
       "Bring to a gentle simmer and cook uncovered for 30 to 40 minutes to reduce and thicken into a sticky glaze."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat"
+    ]
   },
   {
     "id": "dennis-marks-bbq-sauce",
@@ -2030,7 +2085,10 @@
       "Let cool for 15 minutes, then stir in 1 tbsp honey.",
       "Pour into a blender and emulsify until completely smooth."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "jeffs-naked-rib-rub",
@@ -2144,6 +2202,9 @@
     ],
     "chefNotes": [
       "For milder heat, omit the cayenne and reduce coarse black pepper to 1 tbsp."
+    ],
+    "tags": [
+      "Quick"
     ]
   },
   {
@@ -2264,7 +2325,11 @@
       "Whisk all dry spices together in a small bowl until evenly distributed.",
       "Rub generously onto skirt or flank steak with a splash of oil and fresh lime or orange juice before grilling."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Quick"
+    ]
   },
   {
     "id": "tapatio-copycat-hot-sauce",
@@ -2396,7 +2461,12 @@
       "Strain (uragoshi) through a fine-mesh sieve, pressing firmly with a ladle.",
       "Return strained sauce to blender on low, sprinkle in 1/8 tsp xanthan gum, and blend 15–20 seconds. Bottle and chill 24–48 hours."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "in-n-out-animal-sauce",
@@ -2502,7 +2572,11 @@
       "Whisk mayonnaise, ketchup, sweet pickle relish, vinegar, sugar, and paprika together in a bowl until uniform.",
       "Refrigerate for at least 30 minutes before spreading on toasted burger buns."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "thai-suki-sauce",
@@ -2642,6 +2716,9 @@
     ],
     "chefNotes": [
       "Your email printout has (1.5×) numbers written in parentheses next to each line—just click the 'Generous (1½×)' preset button above to get those exact numbers!"
+    ],
+    "tags": [
+      "Quick"
     ]
   },
   {
@@ -2746,7 +2823,11 @@
       "Simmer & Reduce: Simmer gently for 12–18 minutes until reduced by 1/3 to 1/2 and coating the back of a spoon.",
       "Cool & Strain: Discard green onion and ginger. Cool completely and store in an airtight jar in the fridge for up to 2–3 months."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Quick"
+    ]
   },
   {
     "id": "gyoza-no-tare",
@@ -2839,7 +2920,11 @@
       "Whisk all ingredients together in a small bowl until the sugar and dashi dissolve.",
       "Optional: add finely grated fresh ginger, rayu chili oil, or a drop of lemon juice."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Quick"
+    ]
   },
   {
     "id": "tentsuyu-tempura-sauce",
@@ -2906,7 +2991,11 @@
       "Heat over medium just until it begins to boil to cook off the mirin alcohol.",
       "Remove from heat and serve warm or at room temperature with grated daikon radish."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Quick"
+    ]
   },
   {
     "id": "pietro-japanese-dressing",
@@ -3053,7 +3142,12 @@
       "Whisk or blend soy sauce, rice vinegar, grated onion, garlic, mirin, sugar, Dijon mustard, salt, and pepper.",
       "Slowly whisk in vegetable oil and toasted sesame oil to emulsify, then stir in toasted sesame seeds."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "creamy-coleslaw-dressing",
@@ -3156,7 +3250,10 @@
       "Fold in the 600g shredded cabbage and carrot mix until evenly coated.",
       "Refrigerate for at least 2 hours before serving so flavors meld."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "buttermilk-ranch-dressing",
@@ -3294,7 +3391,10 @@
       "Whisk mayonnaise, sour cream, and buttermilk together until smooth.",
       "Stir in herbs, spices, salt, pepper, and fresh lemon juice to taste. Chill 30 minutes before serving."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "italian-dressing-mix",
@@ -3464,7 +3564,10 @@
       "Mix all dry ingredients together and store in a tightly sealed jar.",
       "To prepare dressing: whisk together 1/4 cup white vinegar, 2/3 cup oil, 2 tbsp water, and 2 tbsp of the dry mix."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "french-onion-dip",
@@ -3593,7 +3696,10 @@
       "Sauté chopped onion in olive oil with 1/4 tsp salt until soft and golden. Let cool.",
       "Blend or whisk cottage cheese, sour cream, yogurt, mayonnaise, and seasonings until smooth, then fold in the cooked onions."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "tomato-mozzarella-lemon-drizzle",
@@ -3687,7 +3793,10 @@
       "Whisk olive oil, lemon juice, and lemon zest until lightly emulsified; stir in basil and red pepper flakes.",
       "Spoon over the platter and finish with flaky sea salt and black pepper."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "tony-gemignani-ny-pizza-sauce",
@@ -3779,7 +3888,11 @@
     "instructions": [
       "Crush the whole tomatoes by hand or pulse briefly, then whisk in the tomato puree, sea salt, oregano, onion powder, and black pepper."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "quick-hamburg-steak-sauce",
@@ -3872,7 +3985,11 @@
       "In the skillet used to cook the hamburg steaks, add red wine, water, ketchup, tonkatsu/chunou sauce, and butter.",
       "Simmer 2–3 minutes while scraping up the fond until glossy."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Quick"
+    ]
   },
   {
     "id": "sweet-and-sour-sauce",
@@ -3986,6 +4103,9 @@
     ],
     "chefNotes": [
       "Top up the pineapple juice with water if short of 180g to keep the sweet-to-acid ratio balanced."
+    ],
+    "tags": [
+      "Quick"
     ]
   },
   {
@@ -4158,7 +4278,11 @@
       "Toast buns deeply on a hot skillet. Sear patties on one side for 2 minutes, squirt yellow mustard onto the raw top side, flip so the mustard sizzles into the griddle for 1 minute, and top each patty with American cheese.",
       "Spoon caramelized onions onto one cheesy patty, stack the second cheesy patty on top, and place on a bottom bun layered with 2 tbsp Spread, 4 pickle chips, tomato, and iceberg lettuce."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Pork & Beef"
+    ]
   },
   {
     "id": "japanese-hamburg-steak-1kg",
@@ -4376,7 +4500,11 @@
       "Sear patties in 15g oil over medium-high heat for 2–3 minutes until golden, flip, cover with a lid, and steam-cook on low for 7–8 minutes until 74°C (165°F) internal temp.",
       "Remove patties and deglaze the skillet with the reserved 165g fried onions, 200g water, 105g soy sauce, 75g mirin, and 18g grated garlic. Simmer 2–3 minutes, turn off heat, and swirl in 40g butter."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Pork & Beef"
+    ]
   },
   {
     "id": "authentic-japanese-curry-grams",
@@ -4589,7 +4717,12 @@
       "Gradually stir in 1,400g water in two additions to prevent lumps, add bouillon cubes, cover, and simmer 15 minutes until vegetables are tender.",
       "Stir in ketchup, Worcestershire sauce, soy sauce, sugar, and pepper; simmer uncovered 3 minutes until thickened, then finish with milk and salt."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Pork & Beef",
+      "Soups & Stews"
+    ]
   },
   {
     "id": "hard-rock-tupelo-chicken-tenders",
@@ -4887,7 +5020,12 @@
       "Double-dredge tenders: Flour (Bowl 1) → Egg Wash (Bowl 2) → Flour (Bowl 1) → Egg Wash (Bowl 2) → press firmly into Seasoned Cornflakes (Bowl 3).",
       "Deep-fry in 5–8cm oil at 180°C (356°F) in batches of 4–5 tenders for 3–4 minutes until golden and 74°C (165°F) inside."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Chicken",
+      "Quick"
+    ]
   },
   {
     "id": "southern-buttermilk-fried-chicken-drumelets",
@@ -5071,7 +5209,10 @@
       "Whisk flour, cornstarch, baking powder, and spices. Drizzle 2–3 tbsp marinade into the flour and toss with a fork to form craggy flakes.",
       "Press drumelets firmly into the dredge, rest 10–15 minutes on a wire rack, and fry at 175°C (350°F) for 8–10 minutes (maintaining 155°C–165°C) until 74°C (165°F) at the bone."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Chicken"
+    ]
   },
   {
     "id": "southern-buttermilk-fried-chicken-thighs",
@@ -5255,7 +5396,10 @@
       "Whisk dredge ingredients, drizzle in 3–4 tbsp marinade to form flakes, press chicken into flour, and rest 10–15 minutes on a rack.",
       "Fry at 175°C (350°F) for 6–8 minutes flipping halfway until deep golden and 74°C (165°F) internal temp."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Chicken"
+    ]
   },
   {
     "id": "yamachan-tebasaki-wings",
@@ -5401,7 +5545,13 @@
       "Second Fry: Raise oil to 190°C (374°F) and flash-fry 1 minute per side until shattering crisp.",
       "Brush hot wings generously with the reduced tare and dust heavily with fine white pepper."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Copycat",
+      "Chicken",
+      "Quick"
+    ]
   },
   {
     "id": "chicken-sun-dried-tomato-cream",
@@ -5545,7 +5695,10 @@
       "Melt remaining 1 tbsp butter, sauté garlic and red pepper flakes for 1–2 minutes, then stir in chicken broth, heavy cream, sun-dried tomatoes, Parmesan, thyme, oregano, and dried basil.",
       "Simmer 3–5 minutes until slightly thickened, return chicken to skillet, and roast in oven for 25–30 minutes until 79°C (175°F) internal temperature. Garnish with fresh basil."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Chicken"
+    ]
   },
   {
     "id": "juicy-sasami-chicken-fajitas",
@@ -5694,7 +5847,12 @@
       "Sauté sliced peppers and onions over medium-high heat for 5–6 minutes until charred and crisp-tender; remove to a bowl.",
       "Flash-sear chicken strips in a single layer for 90 seconds per side (or air-fry at 200°C for 6–8 minutes) until 74°C (165°F). Toss back with veggies and serve in warm tortillas."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Chicken",
+      "Quick"
+    ]
   },
   {
     "id": "chinese-chicken-stir-fry",
@@ -5917,7 +6075,11 @@
       "Stir-fry garlic and ginger for 10 seconds, then toss in onions and bell peppers for 2–3 minutes until crisp-tender.",
       "Return chicken to the wok, pour in the sauce, and toss 1–2 minutes until glossy and thickened."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Chicken",
+      "Quick"
+    ]
   },
   {
     "id": "honey-garlic-pork-chops",
@@ -6042,7 +6204,11 @@
       "Melt butter in the same pan, sauté minced garlic for 30 seconds, and add honey, water/broth, and vinegar.",
       "Simmer 3–4 minutes until reduced and syrupy, return pork chops to the pan to coat, and broil 1–2 minutes for caramelized edges."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Pork & Beef",
+      "Quick"
+    ]
   },
   {
     "id": "dennis-marks-smoked-pork-ribs",
@@ -6129,7 +6295,10 @@
       "Unwrap, baste both sides with BBQ sauce, and return to racks for 45–60 minutes.",
       "Apply the Bend Test every 15 minutes: grab near the center with tongs—ribs pass when they bend 90 degrees and the meat surface begins to crack. Double-wrap in foil and rest in a cooler for 20 minutes."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Pork & Beef"
+    ]
   },
   {
     "id": "mexican-chorizo-sausage",
@@ -6301,6 +6470,11 @@
     ],
     "chefNotes": [
       "Transcribed from your Mexican Chorizo Sausage butcher-paper photo and normalized to 1,000g pork so you can easily make 500g or 1kg home batches!"
+    ],
+    "tags": [
+      "Mexican",
+      "Breakfast",
+      "Pork & Beef"
     ]
   },
   {
@@ -6435,7 +6609,12 @@
       "Mix chilled ground pork, hydrated breadcrumbs, salt, white pepper, sage, thyme, marjoram, and nutmeg until sticky.",
       "Portion into patties or links using your chosen count and weight above and pan-fry over medium heat until golden brown."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Breakfast",
+      "Pork & Beef",
+      "Quick"
+    ]
   },
   {
     "id": "stuffed-cabbage-rolls",
@@ -6626,7 +6805,11 @@
       "Sauté sauce onion and garlic in olive oil, add crushed tomatoes, paste, beef broth, Worcestershire, and seasonings; simmer 5–10 minutes.",
       "Layer rolls seam-side down over sauce in a heavy covered pot, pour remaining sauce on top, cover tightly, and bake at 150°C (300°F) for 3 hours."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Pork & Beef",
+      "Soups & Stews"
+    ]
   },
   {
     "id": "rock-shrimp-creole",
@@ -6784,7 +6967,11 @@
       "Add 907g rock shrimp and cook ~3 minutes until opaque.",
       "Pour in warm tomato Creole mixture, bring to a boil, cover, and simmer 5 minutes. Serve over hot rice."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "crispy-beer-battered-fish-and-chips",
@@ -6892,7 +7079,10 @@
       "Whisk flour, baking powder, paprika, and ice-cold beer together just until combined.",
       "Dip dredged fish into the beer batter and fry at 190°C (375°F) for 5 to 8 minutes until golden and crisp."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "buttermilk-corn-dogs",
@@ -7013,7 +7203,11 @@
       "Whisk in egg, vegetable oil, and buttermilk until smooth. Pour into a tall drinking glass for easy dipping.",
       "Skewer dried wieners, dip into the batter, and fry at 180°C (356°F) for 3 to 4 minutes until deep golden brown."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Pork & Beef",
+      "Quick"
+    ]
   },
   {
     "id": "costco-high-roller-pinwheels",
@@ -7149,14 +7343,18 @@
       "Layer cheese slices, turkey breast, crispy bacon, deseeded diced tomatoes, and dry greens.",
       "Roll tightly into logs, wrap in plastic wrap, and chill 30–60 minutes before slicing into 1-inch pinwheels with a serrated knife."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "katsudon-simmering-sauce",
     "title": "Katsudon Dashi-Shoyu Simmering Sauce",
     "subtitle": "Gram-exact donburi broth for simmering crispy tonkatsu with egg & onion",
-    "category": "mains_meats",
-    "categoryLabel": "Mains, Meats & Fried",
+    "category": "sauces_dressings",
+    "categoryLabel": "Sauces, Dressings & Rubs",
     "sourceType": "local",
     "sourceFile": "03_Mains_and_Meats/Katsudon Recipe.txt",
     "googleDocUrl": "",
@@ -7242,7 +7440,11 @@
       "Whisk water, dashi powder, brown sugar, shoyu, and mirin together.",
       "Simmer sliced onion in half the broth per bowl, lay sliced tonkatsu on top, pour beaten egg around the cutlet, cover for 60 seconds until softly set, and slide over hot steamed rice."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Quick"
+    ]
   },
   {
     "id": "pork-fried-rice-682g",
@@ -7412,6 +7614,10 @@
     ],
     "chefNotes": [
       "Tip: Drag the 'Cold Cooked White Rice' slider directly to match whatever weight of leftover rice is on your scale!"
+    ],
+    "tags": [
+      "Pork & Beef",
+      "Quick"
     ]
   },
   {
@@ -7574,7 +7780,10 @@
       "Whisk eggs with 1/2 tsp sugar and a pinch of salt per egg, cook into thin crepes, and slice into fine ribbons (kinshi tamago).",
       "Fold the drained simmered vegetables into warm sushi rice and top generously with the shredded egg."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese"
+    ]
   },
   {
     "id": "mexican-red-rice",
@@ -7668,7 +7877,11 @@
       "Blend or crush 200g tomato with 2 garlic cloves, 2 tbsp chicken bouillon, and 630ml water.",
       "Pour into the toasted rice, bring to a boil, cover tightly, and simmer on low for exactly 17 minutes. Rest 5–10 minutes off heat before fluffing."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Quick"
+    ]
   },
   {
     "id": "butter-onion-rice-pilaf",
@@ -7782,7 +7995,10 @@
       "Pour in 500g hot water with dissolved bouillon cube, add bay leaf, bring to a boil, cover, and simmer on low for 15 minutes.",
       "Rest covered off heat for 10 minutes, fluff with a fork, and fold in fresh parsley."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "pinto-beans-boil-to-refried",
@@ -7918,7 +8134,10 @@
       "Heat 2–3 tbsp lard or oil in a skillet, cook chopped onion until golden, and add minced garlic and cumin for 30 seconds.",
       "Add drained beans, mash with a potato masher, and gradually splash in reserved bean liquid over medium-low heat until creamy and spreadable."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican"
+    ]
   },
   {
     "id": "mexican-refried-beans-canned",
@@ -8030,7 +8249,11 @@
       "Sauté diced onion in lard or oil for 3–4 minutes until soft, add garlic for 1 minute, then bloom cumin, chili powder, and oregano for 30 seconds.",
       "Add beans and 2 tbsp reserved liquid, simmer 2–3 minutes, and mash with a potato masher (adding extra liquid as needed) until creamy."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Quick"
+    ]
   },
   {
     "id": "negi-shio-dare-cabbage",
@@ -8178,7 +8401,12 @@
       "Place a large mixing bowl on the kitchen scale, tare to 0.0g, and weigh all sesame oil and seasonings directly into the bowl. Whisk well.",
       "Toss cabbage in 2–3 batches until evenly glossy, rest 5–10 minutes at room temp to lightly wilt, and serve."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Japanese",
+      "Copycat",
+      "Quick"
+    ]
   },
   {
     "id": "crispy-beer-battered-onion-rings",
@@ -8368,7 +8596,10 @@
       "Whisk ice-cold beer into the remaining dry mix just until combined.",
       "Coat onion rings in the reserved dry mix, dip in beer batter, and fry at 190°C (375°F) for 2–3 minutes until crisp and golden. Drain on a wire rack and salt immediately."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "classic-homemade-guacamole",
@@ -8480,7 +8711,11 @@
       "Scoop in avocado flesh and coarsely mash into chunky bite-sized pieces.",
       "Gently fold in fresh lime juice, seeded diced tomato, and remaining cilantro."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Mexican",
+      "Quick"
+    ]
   },
   {
     "id": "air-fryer-crispy-okra",
@@ -8583,7 +8818,10 @@
       "Toss with oil, garlic powder, smoked paprika, salt, and optional cornstarch.",
       "Air-fry in a single layer at 200°C (390°F) for 10–12 minutes, shaking halfway, then spritz with fresh lemon juice."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "creamy-tomato-soup-cream-cheese",
@@ -8706,7 +8944,10 @@
       "Discard bay leaf and blend smooth with an immersion blender.",
       "Temper softened cream cheese with 120ml warm soup in a small bowl until smooth, then whisk back into the pot."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Soups & Stews"
+    ]
   },
   {
     "id": "tataki-kyuri-smashed-cucumber-salad",
@@ -8835,6 +9076,10 @@
     "chefNotes": [
       "Smashing the cucumbers instead of cleanly slicing them creates craggy, fractured surfaces that allow the sesame-soy dressing to cling and infuse rapidly.",
       "Toss and chill for 15–20 minutes right before serving. Dressing cucumbers too far in advance causes them to release excess water and lose their signature snappy crunch."
+    ],
+    "tags": [
+      "Japanese",
+      "Quick"
     ]
   },
   {
@@ -8954,6 +9199,9 @@
       "Why Skin-Side Up in the Bath: Keeping the white flesh submerged maximizes broth absorption via capillary action, while keeping the purple skin above the dark soy sauce preserves its vibrant jewel tone.",
       "No Salt Needed: Japanese eggplants are naturally sweet without bitterness; pre-salting makes the finished dish overly salty once steeped in shoyu and turns the flesh spongy.",
       "Frying Oil & Optional Toppings: Use neutral oil (canola, vegetable, or rice bran) to 1.5–2 cm depth in a small skillet, and finish with optional sliced green onions (negi) or katsuobushi to taste."
+    ],
+    "tags": [
+      "Japanese"
     ]
   },
   {
@@ -9089,7 +9337,11 @@
       "Mix in baking soda and salt, then fold in flour just until combined.",
       "Fold in chocolate chips, portion onto baking sheets according to your chosen cookie count and gram weight, and bake at 190°C (375°F) for ~12 minutes."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Baking",
+      "Quick"
+    ]
   },
   {
     "id": "toll-house-double-chocolate-brownies",
@@ -9230,7 +9482,11 @@
       "Fold in the flour mixture, then stir in the remaining 170g (1 cup) chocolate chips and nuts.",
       "Spread in a greased 9-inch square pan and bake 30–35 minutes. Cool completely and cut into squares."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Copycat",
+      "Baking"
+    ]
   },
   {
     "id": "mia-and-daddy-honey-lemonade",
@@ -9304,7 +9560,10 @@
     "instructions": [
       "Stir honey with a splash of warm water until dissolved, then mix with fresh lemon juice and cold water over ice."
     ],
-    "chefNotes": []
+    "chefNotes": [],
+    "tags": [
+      "Quick"
+    ]
   },
   {
     "id": "butter-chicken-curry-mild-spicy",
@@ -9629,6 +9888,10 @@
     ],
     "chefNotes": [
       "Shared by Jeffrey Charles Moyse (Nov 2026) — designed as a split-batch recipe yielding one mild pan and one spicy pan from a single marinated chicken batch and shared velvety tomato base."
+    ],
+    "tags": [
+      "Chicken",
+      "Soups & Stews"
     ]
   },
   {
@@ -9789,6 +10052,10 @@
     "chefNotes": [
       "Always cool the tangzhong to room temperature before adding it to the main dough so the heat does not kill the yeast.",
       "Total flour is 373g (23g in the tangzhong + 350g in the main dough), yielding ~780g of finished dough for 14–16 rolls at 52g each."
+    ],
+    "tags": [
+      "Japanese",
+      "Baking"
     ]
   },
   {
@@ -9947,6 +10214,10 @@
     "chefNotes": [
       "Flavor Tip: Adding 1–2g smoked paprika, cumin, or curry powder alongside the garlic gives the soup a deeper roasted warmth that pairs well with kabocha's natural sweetness.",
       "Gentle Reheating: Avoid boiling after adding milk so the soup stays silky smooth."
+    ],
+    "tags": [
+      "Japanese",
+      "Soups & Stews"
     ]
   },
   {
@@ -10131,6 +10402,11 @@
       "Equipment Note: Use a large, wide heavy-bottomed pot or Dutch oven (at least 4–5 liters) so the cabbage cooks down evenly and the sauce reduces properly.",
       "Protein & Veg Swaps: Replace chicken with 360g thick-cut bacon, 360g sliced smoked sausage, or 480g fresh salmon fillets (lightly floured and seared). Mix in 200g shimeji mushrooms with the stems or 1 cup sweet corn near the end.",
       "Serving & Reheating: Serve over steamed Japanese short-grain rice, alongside crusty bread, or over hot buttered pasta. Refrigerate up to 3 days and reheat gently over low heat (or 50–60% microwave power) with a splash of milk or water—avoid boiling hard."
+    ],
+    "tags": [
+      "Japanese",
+      "Chicken",
+      "Soups & Stews"
     ]
   },
   {
@@ -10287,6 +10563,9 @@
       "Best Cheese Choice: Engineered specifically for pre-shredded, low-moisture mozzarella (such as the yellow Costco bag) so it melts silky-smooth without turning stringy or clumping.",
       "Sodium Citrate Variation: If you have sodium citrate on hand, skip both the cornstarch and processed cheese. Dissolve 5g sodium citrate in 200g milk or pasta water, bring to a simmer, pull off the heat, and whisk in 150–200g mozzarella.",
       "Reheating Leftovers: Warm gently in a skillet or microwave with a splash of milk (15–30g per serving), stirring halfway through so the sauce stays creamy instead of separating."
+    ],
+    "tags": [
+      "Quick"
     ]
   },
   {
@@ -10451,6 +10730,11 @@
       "Dry Mix Prep & Storage: Whisk the 708g dry mix thoroughly for 1 full minute (or sift twice) so the leaveners and salt distribute evenly. Keeps in an airtight container at room temperature for up to 3 months.",
       "Flour Protein Target (~10–11%): All-purpose flour works out of the box, or blend 300g bread flour + 300g cake flour for the same medium-protein elasticity without turning cakey.",
       "Buttermilk & Butter Swaps: Replace the 225g milk + 12g acid with 260g buttermilk when available. Neutral oil yields the classic pliable diner chew; swap in melted butter for richer flavor."
+    ],
+    "tags": [
+      "Breakfast",
+      "Copycat",
+      "Quick"
     ]
   }
 ]

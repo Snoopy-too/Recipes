@@ -7,17 +7,31 @@
   /** @type {Array<Record<string, any>>} */
   const recipes = JSON.parse(dataEl.textContent || '[]');
   const recipeMap = new Map(recipes.map((r) => [r.id, r]));
+  const recipeIndexMap = new Map(recipes.map((r, idx) => [r.id, idx]));
+
+  const FAV_STORAGE_KEY = 'montoya_recipes_favorites_v1';
+  const RECENT_STORAGE_KEY = 'montoya_recipes_recent_v1';
+  const MAX_RECENT = 5;
 
   const gridEl = document.getElementById('recipe-grid');
   const emptyEl = document.getElementById('empty-state');
+  const emptyMsgEl = document.getElementById('empty-state-msg');
   const metaEl = document.getElementById('results-meta');
+  const crossHintEl = document.getElementById('cross-category-hint');
   const searchInput = document.getElementById('search-input');
   const searchClear = document.getElementById('search-clear');
+  const sortSelect = document.getElementById('sort-select');
+  const favCountEl = document.getElementById('fav-count');
+  const clearFiltersBtn = document.getElementById('clear-filters');
+  const recentSectionEl = document.getElementById('recent-section');
+  const recentListEl = document.getElementById('recent-list');
   const catButtons = Array.from(document.querySelectorAll('.cat-pill'));
+  const tagButtons = Array.from(document.querySelectorAll('.tag-pill'));
 
   const backdrop = document.getElementById('modal-backdrop');
   const modalDialog = backdrop ? backdrop.querySelector('.modal') : null;
   const modalClose = document.getElementById('modal-close');
+  const modalFav = document.getElementById('modal-fav');
   const modalIcon = document.getElementById('modal-icon');
   const modalTitle = document.getElementById('modal-title');
   const modalSubtitle = document.getElementById('modal-subtitle');
@@ -29,12 +43,160 @@
   const sourceFooter = document.getElementById('source-footer');
 
   let activeCategory = 'all';
+  let activeTag = '';
+  let activeSort = 'default';
   let searchQuery = '';
   let useFahrenheit = true;
   let showBakersPct = false;
   let currentRecipe = null;
   let currentCount = 1;
   let currentWeight = 1;
+
+  function loadStoredIds(key) {
+    try {
+      const raw = window.localStorage.getItem(key);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return [];
+      return parsed.filter((id) => typeof id === 'string' && recipeMap.has(id));
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function saveStoredIds(key, ids) {
+    try {
+      window.localStorage.setItem(key, JSON.stringify(ids));
+    } catch (_) {
+      // Ignore storage quota / private-mode errors
+    }
+  }
+
+  const favoriteIds = new Set(loadStoredIds(FAV_STORAGE_KEY));
+  let recentIds = loadStoredIds(RECENT_STORAGE_KEY).slice(0, MAX_RECENT);
+
+  function normalizeText(value) {
+    return String(value || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  const searchIndex = new Map(
+    recipes.map((r) => {
+      const title = normalizeText(r.title);
+      const subtitle = normalizeText(r.subtitle);
+      const category = normalizeText(r.categoryLabel);
+      const tags = normalizeText((r.tags || []).join(' '));
+      const ingredients = normalizeText(
+        (r.ingredientGroups || [])
+          .flatMap((g) => (g.ingredients || []).map((i) => i.name || ''))
+          .join(' ')
+      );
+      const notes = normalizeText(
+        [
+          ...(r.ingredientGroups || []).flatMap((g) =>
+            (g.ingredients || []).map((i) => i.notes || '')
+          ),
+          ...(r.chefNotes || []),
+        ].join(' ')
+      );
+      const full = [title, subtitle, category, tags, ingredients, notes].join(' ');
+      return [r.id, { title, subtitle, category, tags, ingredients, notes, full }];
+    })
+  );
+
+  function scoreSearchMatch(recipe, tokens, normalizedPhrase) {
+    if (tokens.length === 0) return 1;
+    const entry = searchIndex.get(recipe.id);
+    if (!entry) return 0;
+
+    for (let i = 0; i < tokens.length; i++) {
+      if (!entry.full.includes(tokens[i])) return 0;
+    }
+
+    let score = 1;
+    if (normalizedPhrase && entry.title.includes(normalizedPhrase)) {
+      score += 20;
+    }
+    tokens.forEach((tok) => {
+      if (entry.title.includes(tok)) score += 10;
+      if (entry.tags.includes(tok) || entry.category.includes(tok)) score += 6;
+      if (entry.subtitle.includes(tok)) score += 4;
+      if (entry.ingredients.includes(tok)) score += 3;
+      if (entry.notes.includes(tok)) score += 1;
+    });
+    return score;
+  }
+
+  function updateFavBadge() {
+    if (favCountEl) {
+      favCountEl.textContent = String(favoriteIds.size);
+    }
+  }
+
+  function syncModalFavButton() {
+    if (!modalFav || !currentRecipe) return;
+    const isFav = favoriteIds.has(currentRecipe.id);
+    modalFav.textContent = isFav ? '★' : '☆';
+    modalFav.classList.toggle('is-fav', isFav);
+    modalFav.setAttribute(
+      'aria-label',
+      isFav ? 'Remove from favorites' : 'Add to favorites'
+    );
+  }
+
+  function toggleFavorite(id) {
+    if (!recipeMap.has(id)) return;
+    if (favoriteIds.has(id)) {
+      favoriteIds.delete(id);
+    } else {
+      favoriteIds.add(id);
+    }
+    saveStoredIds(FAV_STORAGE_KEY, Array.from(favoriteIds));
+    updateFavBadge();
+    syncModalFavButton();
+    renderGrid();
+  }
+
+  function recordRecent(id) {
+    if (!recipeMap.has(id)) return;
+    recentIds = [id, ...recentIds.filter((item) => item !== id)].slice(0, MAX_RECENT);
+    saveStoredIds(RECENT_STORAGE_KEY, recentIds);
+    renderRecent();
+  }
+
+  function renderRecent() {
+    if (!recentSectionEl || !recentListEl) return;
+    const show =
+      recentIds.length > 0 &&
+      activeCategory === 'all' &&
+      !activeTag &&
+      !searchQuery.trim();
+    recentSectionEl.classList.toggle('visible', show);
+    if (!show) return;
+
+    recentListEl.replaceChildren();
+    recentIds.forEach((id) => {
+      const r = recipeMap.get(id);
+      if (!r) return;
+      const chip = el('button', 'recent-chip');
+      chip.type = 'button';
+      chip.appendChild(el('span', null, (r.icon || '🍽️') + ' ' + r.title));
+      chip.addEventListener('click', () => openRecipe(r.id));
+      recentListEl.appendChild(chip);
+    });
+  }
+
+  function resetAllFilters() {
+    activeCategory = 'all';
+    activeTag = '';
+    catButtons.forEach((b) =>
+      b.classList.toggle('active', b.dataset.category === 'all')
+    );
+    tagButtons.forEach((b) => b.classList.remove('active'));
+    renderGrid();
+  }
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -96,38 +258,139 @@
   }
 
   function renderGrid() {
-    const q = searchQuery.trim().toLowerCase();
-    const filtered = recipes.filter((r) => {
-      if (activeCategory !== 'all' && r.category !== activeCategory) return false;
-      if (!q) return true;
-      const haystack = [
-        r.title,
-        r.subtitle,
-        r.categoryLabel,
-        ...(r.ingredientGroups || []).flatMap((g) =>
-          (g.ingredients || []).map((i) => i.name)
-        ),
-      ]
-        .join(' ')
-        .toLowerCase();
-      return haystack.includes(q);
+    const normalizedPhrase = normalizeText(searchQuery).trim();
+    const tokens = normalizedPhrase ? normalizedPhrase.split(/\s+/).filter(Boolean) : [];
+    const hasFilter = activeCategory !== 'all' || Boolean(activeTag);
+
+    if (clearFiltersBtn) {
+      clearFiltersBtn.classList.toggle('visible', hasFilter);
+    }
+
+    const globalSearchMatches = [];
+    const filteredScored = [];
+
+    recipes.forEach((r) => {
+      const score = scoreSearchMatch(r, tokens, normalizedPhrase);
+      if (score <= 0) return;
+
+      globalSearchMatches.push(r);
+
+      if (activeCategory === 'favorites' && !favoriteIds.has(r.id)) return;
+      if (
+        activeCategory !== 'all' &&
+        activeCategory !== 'favorites' &&
+        r.category !== activeCategory
+      ) {
+        return;
+      }
+      if (activeTag && !(Array.isArray(r.tags) && r.tags.includes(activeTag))) {
+        return;
+      }
+
+      filteredScored.push({ recipe: r, score });
     });
+
+    filteredScored.sort((a, b) => {
+      if (activeSort === 'az') {
+        return a.recipe.title.localeCompare(b.recipe.title);
+      }
+      if (activeSort === 'za') {
+        return b.recipe.title.localeCompare(a.recipe.title);
+      }
+      if (activeSort === 'newest') {
+        return (
+          (recipeIndexMap.get(b.recipe.id) || 0) -
+          (recipeIndexMap.get(a.recipe.id) || 0)
+        );
+      }
+      if (activeSort === 'favorites') {
+        const favDiff =
+          (favoriteIds.has(b.recipe.id) ? 1 : 0) -
+          (favoriteIds.has(a.recipe.id) ? 1 : 0);
+        if (favDiff !== 0) return favDiff;
+      }
+      if (tokens.length > 0 && b.score !== a.score) {
+        return b.score - a.score;
+      }
+      return (
+        (recipeIndexMap.get(a.recipe.id) || 0) -
+        (recipeIndexMap.get(b.recipe.id) || 0)
+      );
+    });
+
+    const filtered = filteredScored.map((item) => item.recipe);
+
+    if (crossHintEl) {
+      crossHintEl.replaceChildren();
+      const hiddenMatches = globalSearchMatches.length - filtered.length;
+      if (tokens.length > 0 && hasFilter && hiddenMatches > 0) {
+        const msg = el(
+          'span',
+          null,
+          'Found ' +
+            hiddenMatches +
+            ' more ' +
+            (hiddenMatches === 1 ? 'match' : 'matches') +
+            ' in other categories or tags.'
+        );
+        const btn = el('button', 'cross-hint-btn', 'Show all ' + globalSearchMatches.length + ' matches');
+        btn.type = 'button';
+        btn.addEventListener('click', resetAllFilters);
+        crossHintEl.appendChild(msg);
+        crossHintEl.appendChild(btn);
+        crossHintEl.classList.add('visible');
+      } else {
+        crossHintEl.classList.remove('visible');
+      }
+    }
 
     gridEl.replaceChildren();
 
     filtered.forEach((r) => {
-      const card = el('button', 'recipe-card');
-      card.type = 'button';
+      const card = el('article', 'recipe-card');
+      card.setAttribute('role', 'button');
+      card.tabIndex = 0;
       card.addEventListener('click', () => openRecipe(r.id));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openRecipe(r.id);
+        }
+      });
 
       const top = el('div', 'card-top');
       top.appendChild(el('span', 'card-icon', r.icon || '🍽️'));
-      top.appendChild(el('span', 'card-cat', r.categoryLabel || 'Recipe'));
+
+      const topRight = el('div', 'card-top-right');
+      topRight.appendChild(el('span', 'card-cat', r.categoryLabel || 'Recipe'));
+
+      const isFav = favoriteIds.has(r.id);
+      const favBtn = el('button', 'fav-btn' + (isFav ? ' is-fav' : ''), isFav ? '★' : '☆');
+      favBtn.type = 'button';
+      favBtn.setAttribute(
+        'aria-label',
+        (isFav ? 'Remove ' : 'Add ') + r.title + (isFav ? ' from favorites' : ' to favorites')
+      );
+      favBtn.title = isFav ? 'Remove favorite' : 'Favorite recipe';
+      favBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        toggleFavorite(r.id);
+      });
+      topRight.appendChild(favBtn);
+      top.appendChild(topRight);
       card.appendChild(top);
 
       card.appendChild(el('h2', 'card-title', r.title));
       if (r.subtitle) {
         card.appendChild(el('p', 'card-subtitle', r.subtitle));
+      }
+
+      if (Array.isArray(r.tags) && r.tags.length > 0) {
+        const tagRow = el('div', 'card-tags');
+        r.tags.forEach((t) => {
+          tagRow.appendChild(el('span', 'card-tag', t));
+        });
+        card.appendChild(tagRow);
       }
 
       const meta = el('div', 'card-meta');
@@ -141,7 +404,18 @@
 
     metaEl.textContent =
       'Showing ' + filtered.length + ' of ' + recipes.length + ' recipes';
+
+    if (emptyMsgEl) {
+      if (activeCategory === 'favorites' && favoriteIds.size === 0) {
+        emptyMsgEl.textContent =
+          'No favorites yet. Tap the ☆ star on any recipe card to save your go-to dishes here.';
+      } else {
+        emptyMsgEl.textContent =
+          'No recipes matched your search. Try another ingredient or clear the filter.';
+      }
+    }
     emptyEl.classList.toggle('visible', filtered.length === 0);
+    renderRecent();
   }
 
   function getScaleFactor() {
@@ -465,6 +739,8 @@
     modalIcon.textContent = r.icon || '🍽️';
     modalTitle.textContent = r.title;
     modalSubtitle.textContent = r.subtitle || '';
+    syncModalFavButton();
+    recordRecent(r.id);
 
     instructionsContainer.replaceChildren();
     renderMetaStrip();
@@ -509,6 +785,39 @@
     });
   });
 
+  tagButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const clickedTag = btn.dataset.tag || '';
+      if (activeTag === clickedTag) {
+        activeTag = '';
+        btn.classList.remove('active');
+      } else {
+        activeTag = clickedTag;
+        tagButtons.forEach((b) => b.classList.toggle('active', b === btn));
+      }
+      renderGrid();
+    });
+  });
+
+  if (clearFiltersBtn) {
+    clearFiltersBtn.addEventListener('click', resetAllFilters);
+  }
+
+  if (sortSelect) {
+    sortSelect.addEventListener('change', () => {
+      activeSort = sortSelect.value || 'default';
+      renderGrid();
+    });
+  }
+
+  if (modalFav) {
+    modalFav.addEventListener('click', () => {
+      if (currentRecipe) {
+        toggleFavorite(currentRecipe.id);
+      }
+    });
+  }
+
   searchInput.addEventListener('input', () => {
     searchQuery = searchInput.value;
     searchClear.classList.toggle('visible', searchQuery.length > 0);
@@ -533,6 +842,7 @@
     }
   });
 
+  updateFavBadge();
   renderGrid();
 
   if (window.location.hash.length > 1) {

@@ -15,6 +15,7 @@ $errorMessage = null;
 $catalog = [
     'recipes' => [],
     'categories' => [],
+    'tags' => [],
     'total' => 0,
 ];
 
@@ -73,6 +74,11 @@ $safeJson = json_encode(
           <span>All</span>
           <span class="cat-count"><?= $service->escape((string) $catalog['total']) ?></span>
         </button>
+        <button class="cat-pill cat-pill-fav" type="button" data-category="favorites">
+          <span aria-hidden="true">★</span>
+          <span>Favorites</span>
+          <span id="fav-count" class="cat-count">0</span>
+        </button>
         <?php foreach ($catalog['categories'] as $cat): ?>
           <button
             class="cat-pill"
@@ -85,10 +91,46 @@ $safeJson = json_encode(
         <?php endforeach; ?>
       </nav>
 
-      <div id="results-meta" class="results-meta"></div>
+      <?php if (!empty($catalog['tags'])): ?>
+        <div class="tag-bar" role="group" aria-label="Filter by tag">
+          <span class="tag-bar-label">Tags:</span>
+          <?php foreach ($catalog['tags'] as $tag): ?>
+            <button
+              class="tag-pill"
+              type="button"
+              data-tag="<?= $service->escape($tag['id']) ?>"
+            >
+              <span><?= $service->escape($tag['label']) ?></span>
+              <span class="tag-count"><?= $service->escape((string) $tag['count']) ?></span>
+            </button>
+          <?php endforeach; ?>
+          <button id="clear-filters" class="clear-filters-btn" type="button">Reset filters</button>
+        </div>
+      <?php endif; ?>
+
+      <section id="recent-section" class="recent-section" aria-label="Recently viewed recipes">
+        <span class="recent-label">Recently viewed:</span>
+        <div id="recent-list" class="recent-list"></div>
+      </section>
+
+      <div class="results-toolbar">
+        <div id="results-meta" class="results-meta"></div>
+        <label class="sort-wrap">
+          <span class="sort-label">Sort:</span>
+          <select id="sort-select" class="sort-select" aria-label="Sort recipes">
+            <option value="default">Default</option>
+            <option value="newest">Newest Added</option>
+            <option value="az">A – Z</option>
+            <option value="za">Z – A</option>
+            <option value="favorites">Favorites First</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="cross-category-hint" class="cross-hint" role="status" aria-live="polite"></div>
       <div id="recipe-grid" class="recipe-grid"></div>
       <div id="empty-state" class="empty-state">
-        <p>No recipes matched your search. Try another ingredient or clear the filter.</p>
+        <p id="empty-state-msg">No recipes matched your search. Try another ingredient or clear the filter.</p>
       </div>
     <?php endif; ?>
   </main>
@@ -103,7 +145,10 @@ $safeJson = json_encode(
             <p id="modal-subtitle" class="modal-subtitle"></p>
           </div>
         </div>
-        <button id="modal-close" class="modal-close" type="button" aria-label="Close recipe">&times;</button>
+        <div class="modal-actions">
+          <button id="modal-fav" class="fav-btn modal-fav-btn" type="button" aria-label="Toggle favorite" title="Favorite recipe">☆</button>
+          <button id="modal-close" class="modal-close" type="button" aria-label="Close recipe">&times;</button>
+        </div>
       </div>
 
       <div class="modal-body">

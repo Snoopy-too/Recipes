@@ -18,6 +18,7 @@ final class RecipeService
      * @return array{
      *     recipes: array<int, array<string, mixed>>,
      *     categories: array<string, array{id: string, label: string, count: int}>,
+     *     tags: array<int, array{id: string, label: string, count: int}>,
      *     total: int
      * }
      */
@@ -25,6 +26,7 @@ final class RecipeService
     {
         $recipes = $this->repository->findAll();
         $categories = [];
+        $tagsMap = [];
 
         foreach ($recipes as $recipe) {
             $catId = (string) ($recipe['category'] ?? 'uncategorized');
@@ -38,11 +40,41 @@ final class RecipeService
                 ];
             }
             $categories[$catId]['count']++;
+
+            if (isset($recipe['tags']) && is_array($recipe['tags'])) {
+                foreach ($recipe['tags'] as $rawTag) {
+                    if (!is_string($rawTag)) {
+                        continue;
+                    }
+                    $label = trim($rawTag);
+                    if ($label === '') {
+                        continue;
+                    }
+                    $tagId = strtolower($label);
+                    if (!isset($tagsMap[$tagId])) {
+                        $tagsMap[$tagId] = [
+                            'id' => $label,
+                            'label' => $label,
+                            'count' => 0,
+                        ];
+                    }
+                    $tagsMap[$tagId]['count']++;
+                }
+            }
         }
+
+        $tags = array_values($tagsMap);
+        usort($tags, static function (array $a, array $b): int {
+            if ($a['count'] !== $b['count']) {
+                return $b['count'] <=> $a['count'];
+            }
+            return strcmp($a['label'], $b['label']);
+        });
 
         return [
             'recipes' => $recipes,
             'categories' => $categories,
+            'tags' => $tags,
             'total' => count($recipes),
         ];
     }
