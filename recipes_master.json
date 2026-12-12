@@ -10288,5 +10288,169 @@
       "Sodium Citrate Variation: If you have sodium citrate on hand, skip both the cornstarch and processed cheese. Dissolve 5g sodium citrate in 200g milk or pasta water, bring to a simmer, pull off the heat, and whisk in 150–200g mozzarella.",
       "Reheating Leftovers: Warm gently in a skillet or microwave with a splash of milk (15–30g per serving), stirring halfway through so the sauce stays creamy instead of separating."
     ]
+  },
+  {
+    "id": "ihop-style-dry-pancake-mix-and-batter",
+    "title": "IHOP-Style Dry Pancake Mix & Batter",
+    "subtitle": "Thin, bubbly diner-style pancakes with light elasticity and chew (4-batch dry mix + 1-batch batter)",
+    "category": "breads_doughs",
+    "categoryLabel": "Breads, Doughs & Pizza",
+    "sourceType": "gdocs",
+    "sourceFile": "06_Google_Docs_Recipes/IHOP_Style_Dry_Pancake_Mix_and_Batter.md",
+    "googleDocUrl": "https://docs.google.com/document/d/1hLylVbvbmmB8UhXcNJQDC_kySaNlv3fEkt30S09WJU0/edit",
+    "image": "",
+    "icon": "🥞",
+    "scalingMode": "dough_balls",
+    "pieceName": "Pancakes",
+    "baseCount": 7,
+    "basePieceWeightGrams": 70,
+    "minCount": 2,
+    "maxCount": 28,
+    "minWeightGrams": 45,
+    "maxWeightGrams": 120,
+    "weightStepGrams": 5,
+    "sizePresets": [
+      {
+        "label": "Silver Dollar (45g)",
+        "grams": 45
+      },
+      {
+        "label": "Thin Diner (70g)",
+        "grams": 70
+      },
+      {
+        "label": "Large Diner (95g)",
+        "grams": 95
+      }
+    ],
+    "prepTime": "15 mins",
+    "cookTime": "3–4 mins per pancake",
+    "tempC": 175,
+    "tempF": 350,
+    "yieldText": "708g dry mix (4 batches); 1 batch = 6–8 thin pancakes (~493g batter)",
+    "ingredientGroups": [
+      {
+        "groupName": "Dry Pancake Mix (4 Batches — 708g Total)",
+        "ingredients": [
+          {
+            "name": "All-Purpose Flour",
+            "grams": 600,
+            "amount": 600,
+            "unit": "g",
+            "volumeText": "~5 cups",
+            "isFlour": true,
+            "notes": "Or 300g bread flour + 300g cake flour for ~10–11% protein"
+          },
+          {
+            "name": "Granulated Sugar",
+            "grams": 72,
+            "amount": 72,
+            "unit": "g",
+            "volumeText": "~6 tbsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Baking Powder",
+            "grams": 18,
+            "amount": 18,
+            "unit": "g",
+            "volumeText": "~4.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Baking Soda",
+            "grams": 8,
+            "amount": 8,
+            "unit": "g",
+            "volumeText": "~1.5 tsp",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Fine Salt",
+            "grams": 10,
+            "amount": 10,
+            "unit": "g",
+            "volumeText": "~1.75 tsp",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "groupName": "Final Batter (1 Batch — 6 to 8 Thin Pancakes)",
+        "ingredients": [
+          {
+            "name": "Dry Pancake Mix",
+            "grams": 177,
+            "amount": 177,
+            "unit": "g",
+            "volumeText": "1/4 of dry mix batch",
+            "isFlour": false,
+            "notes": "Shake or stir container before measuring so salt and baking soda stay even"
+          },
+          {
+            "name": "Whole Milk",
+            "grams": 225,
+            "amount": 225,
+            "unit": "g",
+            "volumeText": "225 ml (~1 cup minus 1 tbsp)",
+            "isFlour": false,
+            "notes": "Or skip milk + acid and use 260g buttermilk instead"
+          },
+          {
+            "name": "White Vinegar or Lemon Juice",
+            "grams": 12,
+            "amount": 12,
+            "unit": "g",
+            "volumeText": "~2.5 tsp",
+            "isFlour": false,
+            "notes": "Skip if using 260g buttermilk"
+          },
+          {
+            "name": "Large Egg",
+            "grams": 52,
+            "amount": 1,
+            "unit": "egg",
+            "volumeText": "1 large (~50–55g)",
+            "isFlour": false,
+            "notes": ""
+          },
+          {
+            "name": "Neutral Oil (Canola or Vegetable)",
+            "grams": 25,
+            "amount": 25,
+            "unit": "g",
+            "volumeText": "~2 tbsp",
+            "isFlour": false,
+            "notes": "Gives a chewier, more pliable texture; use melted butter for richer flavor"
+          },
+          {
+            "name": "Vanilla Extract (Optional)",
+            "grams": 2,
+            "amount": 2,
+            "unit": "g",
+            "volumeText": "~1/2 tsp",
+            "isFlour": false,
+            "notes": ""
+          }
+        ]
+      }
+    ],
+    "instructions": [
+      "Acidify the Milk (5 mins): Stir 12g vinegar or lemon juice into 225g whole milk and let sit for 5 minutes until lightly thickened. This reacts with the baking soda for rapid surface bubbling and golden browning. (Skip this step if using 260g buttermilk.)",
+      "Combine Wet Ingredients: Whisk 1 large egg (~50–55g), 25g neutral oil (or melted butter), and 2g optional vanilla extract into the acidified milk mixture until smooth.",
+      "Mix the Batter: Shake or stir the dry mix container first, then add 177g dry pancake mix and whisk until mostly smooth with only a few tiny lumps left. A few extra strokes build just enough gluten for a slight stretch when pulled apart.",
+      "Rest (5–10 mins): Let the batter rest 5 to 10 minutes so the flour hydrates and micro-bubbles form. The batter should pour easily and spread on its own; if it looks thick, stir in 15–20g extra milk.",
+      "Prep the Pan: Heat a griddle or nonstick skillet over medium-low to medium heat (about 175°C / 350°F). Lightly grease the surface, then wipe off the excess with a paper towel for a smooth, uniform golden-brown diner skin.",
+      "Cook and Flip: Pour about 60–75g of batter per pancake. Wait until bubbles form across the entire top, pop, and leave little craters that stay open, with matte edges (about 2 minutes). Flip once and cook 60 to 90 seconds more until lightly browned underneath."
+    ],
+    "chefNotes": [
+      "Dry Mix Prep & Storage: Whisk the 708g dry mix thoroughly for 1 full minute (or sift twice) so the leaveners and salt distribute evenly. Keeps in an airtight container at room temperature for up to 3 months.",
+      "Flour Protein Target (~10–11%): All-purpose flour works out of the box, or blend 300g bread flour + 300g cake flour for the same medium-protein elasticity without turning cakey.",
+      "Buttermilk & Butter Swaps: Replace the 225g milk + 12g acid with 260g buttermilk when available. Neutral oil yields the classic pliable diner chew; swap in melted butter for richer flavor."
+    ]
   }
 ]
